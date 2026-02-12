@@ -1,0 +1,16 @@
+# Binaries
+bin/
+dist/
+*.exe
+*.out
+
+# Logs & data
+data/
+logs/
+*.log
+
+# Editor/OS
+.vscode/
+.idea/
+.DS_Store
+
